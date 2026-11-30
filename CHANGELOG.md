@@ -3,6 +3,7 @@
 ## [2.0.38] - 2026-11-30
 
 - Match Explorer search terms as whole words across species names, synonyms, and taxonomy while keeping inline autocomplete.
+- Vertically align the coverage heading information icon with the title text.
 
 ## [2.0.37] - 2026-11-30
 
