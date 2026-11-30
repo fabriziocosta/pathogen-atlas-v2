@@ -40,8 +40,8 @@ selected feature** section lists the accepted pathogen-evidence PMIDs that were
 answered yes for the selected feature, using the same confidence and sorting
 controls as the pathogen-supporting PMID list. Features without scored answers
 are marked as unscored.
-Each selected species profile shows the number of publications found for the
-species and its pathogen index as a fraction. Enable **Size by Pathogenic
+Each selected species profile shows the Pathogenic Interest Index and then the
+pathogen index as a fraction. Enable **Size by Pathogenic
 Interest Index** to scale map point area by the saved V2 index; clear it to
 return to uniform point sizes.
 The map opens with **Escherichia coli** selected and colored by the estimated
