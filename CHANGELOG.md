@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.38] - 2026-11-30
+
+- Match Explorer search terms as whole words across species names, synonyms, and taxonomy while keeping inline autocomplete.
+
 ## [2.0.37] - 2026-11-30
 
 - Revise the Explorer feature set and definitions, rerun Jev domain questions, and remove pathogenicity estimate options from map colouring.
