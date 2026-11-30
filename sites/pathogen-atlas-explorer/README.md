@@ -6,7 +6,7 @@ need a Python server or database after publication.
 
 The map has exactly one point per species, using that species’ saved Phase 5
 coordinates, and a domain-expert feature profile. Use
-**Color species by** to select any of the 73 feature prevalences, the estimated
+**Colour points by feature (choose from list)** to select any of the 73 feature prevalences, the estimated
 pathogenicity fraction, either 0–1 pathogenicity score, or taxonomy ranks from
 domain through genus. Open **Color settings** to choose a continuous
 **Feature colormap** for numeric values, reverse it, or switch species-circle
@@ -21,7 +21,7 @@ human pathogen evidence threshold. Taxonomy and synonyms appear side by side in
 the species profile. When an exact English Wikipedia article or redirect exists,
 a **Wikipedia** link appears beside the species name; the lookup table records
 the resolved title and URL for every plotted species, including species with no
-matching article. Expand **Pathogen supporting abstracts** to load its PMID
+matching article. Expand **Abstracts supporting pathogenicity for humans** to load its PMID
 list; each PMID opens its PubMed record. PMID data is split into small hashed
 shards and fetched only when the section is expanded, then cached by the
 browser. The initial page load contains the single species coordinate and
@@ -40,12 +40,10 @@ selected feature** section lists the accepted pathogen-evidence PMIDs that were
 answered yes for the selected feature, using the same confidence and sorting
 controls as the pathogen-supporting PMID list. Features without scored answers
 are marked as unscored.
-Each selected species profile shows publication volume and pathogenicity
-fraction scores, the positive sample count, the estimated pathogenicity
-fraction, estimated pathogen-supporting publications, and organism PubMed
-records. Both profile scores are log1p-normalized against the maximum value in
-the v2 dataset. Enable **Size by Pathogenic Interest Index** to scale map point
-area by the saved V2 index; clear it to return to uniform point sizes.
+Each selected species profile shows the number of publications found for the
+species and its pathogen index as a fraction. Enable **Size by Pathogenic
+Interest Index** to scale map point area by the saved V2 index; clear it to
+return to uniform point sizes.
 The map opens with **Escherichia coli** selected and colored by the estimated
 pathogenicity fraction, with reversed Yellow–Green–Blue and Pathogenic Interest
 Index sizing enabled. The feature explanation appears above the map. Expand the

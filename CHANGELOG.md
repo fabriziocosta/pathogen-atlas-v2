@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.33] - 2026-11-30
+
+- Simplify the Explorer profile metrics to species publication count and pathogen index fraction, show the data generation date, and clarify the human bacterial pathogen scope and evidence labels.
+
 ## [2.0.32] - 2026-11-06
 
 - Match V4's Custom Questions handoff window name and use pre-bundled NCBI Taxonomy IDs, removing the fragile per-click taxonomy lookup.
