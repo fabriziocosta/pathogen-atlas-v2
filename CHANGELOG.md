@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.37] - 2026-11-30
+
+- Revise the Explorer feature set and definitions, rerun Jev domain questions, and remove pathogenicity estimate options from map colouring.
+
 ## [2.0.36] - 2026-11-30
 
 - Place Feature plots and Custom Questions information icons inside their controls, remove the extra axis, zero-value, size, and PMID-filter icons, and add spacing below search and colour labels.

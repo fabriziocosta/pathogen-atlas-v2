@@ -83,7 +83,7 @@ def _clean_text(value: Any) -> str:
 def load_domain_expert_question_set(
     path: str | Path = DEFAULT_QUESTION_SET_PATH,
 ) -> dict[str, Any]:
-    """Load the versioned V1 domain question set and validate its Jev shape."""
+    """Load the versioned domain question set and validate its Jev shape."""
     config = load_yaml(resolve_path(path))
     required = {"id", "version", "questions"}
     if not isinstance(config, dict) or required - set(config):

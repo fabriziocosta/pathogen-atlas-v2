@@ -1,10 +1,20 @@
-# V1 domain-expert yes/no questions, migrated as Jev System 1 noul decisions.
+# Versioned Jev System 1 noul questions for the V2 domain-expert feature set.
 id: domain_expert_features
-version: v1-domain-expert-questions-73-v1
+version: v2-domain-expert-questions-71-v1
 source: version1/human_pathogenicity_species.ipynb, cell 18 domain-specific concepts prompt
 source_question_count: 73
 answer_type: noul
 questions:
+  adults:
+    concept: ADULTS
+    category: patient
+    definition: does the infection affect adult patients over 18 years of age?
+    type: noul
+    instructions: >
+      Based only on article.title and article.abstract, assess whether ADULTS applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: does the infection affect adult patients over 18 years of age? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
+    criteria:
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
   air:
     concept: AIR
     category: environmental_reservoir
@@ -90,21 +100,6 @@ questions:
       the concept concerns the organism. V1 expert definition: is the pathogen associated with fish or amphibians?
       Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely
       on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
-  asymptomatic_carriage:
-    concept: ASYMPTOMATIC CARRIAGE
-    category: bacterial_physiology
-    definition: was the pathogen present but not causing infection prior?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether ASYMPTOMATIC CARRIAGE applies
-      to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when
-      the concept concerns the organism. V1 expert definition: was the pathogen present but not causing infection
-      prior? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not
-      rely on outside knowledge or infer unstated facts.'
     criteria:
       'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
         defined by the question.
@@ -200,6 +195,16 @@ questions:
         defined by the question.
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
+  children_adolescents:
+    concept: CHILDREN AND ADOLESCENTS
+    category: patient
+    definition: does the infection affect patients from 1 to 18 years of age?
+    type: noul
+    instructions: >
+      Based only on article.title and article.abstract, assess whether CHILDREN AND ADOLESCENTS applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: does the infection affect patients from 1 to 18 years of age? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
+    criteria:
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
   cutaneous:
     concept: CUTANEOUS
     category: clinical_presentation
@@ -416,36 +421,6 @@ questions:
         defined by the question.
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
-  geography:
-    concept: GEOGRAPHY
-    category: other
-    definition: does the abstract report the city, village, or country where the patient fell ill?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether GEOGRAPHY applies to the human
-      infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept
-      concerns the organism. V1 expert definition: in what city or village in what country did the patient fall
-      ill? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not
-      rely on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
-  immunocompromised:
-    concept: IMMUNOCOMPROMISED
-    category: patient
-    definition: is the infected patient immunocompromised or not immunocompetent?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether IMMUNOCOMPROMISED applies to
-      the human infection or disease in this article. Use species.canonical_name and species.names_in_query when
-      the concept concerns the organism. V1 expert definition: is the infected patient immunocompromised or not
-      immunocompetent? Answer true only when the title or abstract explicitly states or clearly supports the concept.
-      Do not rely on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
   immunology:
     concept: IMMUNOLOGY
     category: other
@@ -462,21 +437,36 @@ questions:
         defined by the question.
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
-  immunosuppressed:
-    concept: IMMUNOSUPPRESSED
+  immunosuppressed_compromised:
+    concept: IMMUNOSUPPRESSED/COMPROMISED
     category: patient
-    definition: is he epatient immunocompromised, for example as the result of undergoing chemotherapy or radiotherapy?
+    definition: is the patient immunocompromised, for example as the result of undergoing chemotherapy, immunotherapy or corticosteroid treatment, or does the infected patient have an underlying condition which results in immunocompromisation, e.g. HIV infection or leukaemia?
     type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether IMMUNOSUPPRESSED applies to
-      the human infection or disease in this article. Use species.canonical_name and species.names_in_query when
-      the concept concerns the organism. V1 expert definition: is he epatient immunocompromised, for example as
-      the result of undergoing chemotherapy or radiotherapy? Answer true only when the title or abstract explicitly
-      states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.'
+    instructions: >
+      Based only on article.title and article.abstract, assess whether IMMUNOSUPPRESSED/COMPROMISED applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: is the patient immunocompromised, for example as the result of undergoing chemotherapy, immunotherapy or corticosteroid treatment, or does the infected patient have an underlying condition which results in immunocompromisation, e.g. HIV infection or leukaemia? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
     criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
+  infants:
+    concept: INFANTS
+    category: patient
+    definition: does the infection affect infant or neonate patients up to 12 months of age?
+    type: noul
+    instructions: >
+      Based only on article.title and article.abstract, assess whether INFANTS applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: does the infection affect infant or neonate patients up to 12 months of age? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
+    criteria:
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
+  intravascular_device_associated:
+    concept: INTRAVASCULAR DEVICE ASSOCIATED
+    category: healthcare_associated
+    definition: is the infection associated with intravenous therapy (to administer nutrients, medicine or hydration), cannulas, or, for example, a pacemaker or prosthetic heart valve?
+    type: noul
+    instructions: >
+      Based only on article.title and article.abstract, assess whether INTRAVASCULAR DEVICE ASSOCIATED applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: is the infection associated with intravenous therapy (to administer nutrients, medicine or hydration), cannulas, or, for example, a pacemaker or prosthetic heart valve? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
+    criteria:
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
   intubation:
     concept: INTUBATION
     category: healthcare_associated
@@ -631,21 +621,6 @@ questions:
         defined by the question.
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
-  ointment:
-    concept: OINTMENT
-    category: healthcare_associated
-    definition: is the infection associated with a dressing, salve or oitnment?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether OINTMENT applies to the human
-      infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept
-      concerns the organism. V1 expert definition: is the infection associated with a dressing, salve or oitnment?
-      Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely
-      on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
   operation:
     concept: OPERATION
     category: infection_context
@@ -686,21 +661,6 @@ questions:
       concerns the organism. V1 expert definition: are multiple infections reported at the same time as the result
       of (local) clusters or outbreaks? Answer true only when the title or abstract explicitly states or clearly
       supports the concept. Do not rely on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
-  patient_age:
-    concept: PATIENT AGE
-    category: patient
-    definition: does the abstract report the infected patient's age or age group (neonate, child, adult, or elderly)?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether PATIENT AGE applies to the human
-      infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept
-      concerns the organism. V1 expert definition: is the infected person a neonate, child, adult or elderly? Answer
-      true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside
-      knowledge or infer unstated facts.'
     criteria:
       'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
         defined by the question.
@@ -783,22 +743,6 @@ questions:
         defined by the question.
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
-  priority_species:
-    concept: PRIORITY SPECIES
-    category: public_health
-    definition: is the pathogen species listed as an emerging infectious disease or as a species of high priority
-      to public health?
-    type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether PRIORITY SPECIES applies to
-      the human infection or disease in this article. Use species.canonical_name and species.names_in_query when
-      the concept concerns the organism. V1 expert definition: is the pathogen species listed as an emerging infectious
-      disease or as a species of high priority to public health? Answer true only when the title or abstract explicitly
-      states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.'
-    criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
   recreation:
     concept: RECREATION
     category: other
@@ -815,20 +759,15 @@ questions:
       'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
         or context, or would require inference or outside knowledge.
   replacement:
-    concept: REPLACEMENT
+    concept: PROSTHESIS/IMPLANT
     category: healthcare_associated
-    definition: is the infection associated with an implant (such as a hip- or heartvalve replacement)?
+    definition: is the infection associated with a prosthesis or implant (such as a hip replacement or heart valve)?
     type: noul
-    instructions: 'Based only on article.title and article.abstract, assess whether REPLACEMENT applies to the human
-      infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept
-      concerns the organism. V1 expert definition: is the infection associated with an implant (such as a hip- or
-      heartvalve replacement)? Answer true only when the title or abstract explicitly states or clearly supports
-      the concept. Do not rely on outside knowledge or infer unstated facts.'
+    instructions: >
+      Based only on article.title and article.abstract, assess whether PROSTHESIS/IMPLANT applies to the human infection or disease in this article. Use species.canonical_name and species.names_in_query when the concept concerns the organism. Definition: is the infection associated with a prosthesis or implant (such as a hip replacement or heart valve)? Answer true only when the title or abstract explicitly states or clearly supports the concept. Do not rely on outside knowledge or infer unstated facts.
     criteria:
-      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense
-        defined by the question.
-      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism
-        or context, or would require inference or outside knowledge.
+      'true': The title or abstract explicitly states or clearly supports that this concept applies in the sense defined by the question.
+      'false': The concept is absent, unsupported by the title or abstract, applies only to an unrelated organism or context, or would require inference or outside knowledge.
   reproductive:
     concept: REPRODUCTIVE
     category: clinical_presentation

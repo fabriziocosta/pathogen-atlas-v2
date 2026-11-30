@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore human pathogen evidence, domain-expert features, taxonomy, and PubMed records by species.">
-  <title>Pathogen Atlas V2 v2.0.36 · Evidence Explorer</title>
+  <title>Pathogen Atlas V2 v2.0.37 · Evidence Explorer</title>
   <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
   <style>
     :root{color-scheme:light;--ink:#132a43;--muted:#63758b;--line:#dce5ed;--canvas:#f1f5f6;--surface:#fff;--teal:#14756e;--teal-dark:#0f625d;--mint:#eaf5f2;--shadow:0 8px 28px rgba(24,49,69,.055)}
@@ -51,14 +51,14 @@
 <body>
   <main class="shell">
     <header class="page-header">
-      <div class="page-title-row"><h1 class="page-title"><span class="title-mark" aria-hidden="true"><img class="title-globe" src="./assets/pathogen-atlas-v4-globe.svg?v=20261103-circle-globe-thick" alt=""><img class="title-bacterium" src="./assets/pathogen-atlas-v4-bacterium.png?v=20261103-bacterium-white-fill" alt=""></span><span class="title-name">Pathogen <span class="title-atlas">Atlas</span><span class="title-version">v2.0.36</span></span><span class="title-meta"><span class="title-last-run" id="lastRunDate">Last run: —</span><span class="title-authors">Authors: <a href="https://experts.exeter.ac.uk/25979-fabrizio-costa" target="_blank" rel="noopener noreferrer">Fabrizio Costa<span class="author-link-glyph" aria-hidden="true">↗</span></a>&nbsp;&nbsp;<a href="https://experts.exeter.ac.uk/20530-michiel-vos" target="_blank" rel="noopener noreferrer">Michiel Vos<span class="author-link-glyph" aria-hidden="true">↗</span></a></span><span class="title-publication">Publications: Michiel Vos, Markus Göker, Richard Bendall, Fabrizio Costa. <cite>Identification and characterisation of bacterial pathogens through Large Language Model-assisted text mining.</cite> <em>bioRxiv</em> 2025.07.29.667369. doi: <a href="https://doi.org/10.1101/2025.07.29.667369" target="_blank" rel="noopener noreferrer">10.1101/2025.07.29.667369</a>.</span></span></h1></div>
+      <div class="page-title-row"><h1 class="page-title"><span class="title-mark" aria-hidden="true"><img class="title-globe" src="./assets/pathogen-atlas-v4-globe.svg?v=20261103-circle-globe-thick" alt=""><img class="title-bacterium" src="./assets/pathogen-atlas-v4-bacterium.png?v=20261103-bacterium-white-fill" alt=""></span><span class="title-name">Pathogen <span class="title-atlas">Atlas</span><span class="title-version">v2.0.37</span></span><span class="title-meta"><span class="title-last-run" id="lastRunDate">Last run: —</span><span class="title-authors">Authors: <a href="https://experts.exeter.ac.uk/25979-fabrizio-costa" target="_blank" rel="noopener noreferrer">Fabrizio Costa<span class="author-link-glyph" aria-hidden="true">↗</span></a>&nbsp;&nbsp;<a href="https://experts.exeter.ac.uk/20530-michiel-vos" target="_blank" rel="noopener noreferrer">Michiel Vos<span class="author-link-glyph" aria-hidden="true">↗</span></a></span><span class="title-publication">Publications: Michiel Vos, Markus Göker, Richard Bendall, Fabrizio Costa. <cite>Identification and characterisation of bacterial pathogens through Large Language Model-assisted text mining.</cite> <em>bioRxiv</em> 2025.07.29.667369. doi: <a href="https://doi.org/10.1101/2025.07.29.667369" target="_blank" rel="noopener noreferrer">10.1101/2025.07.29.667369</a>.</span></span></h1></div>
     </header>
     <section class="workspace">
       <section class="card chart-card" aria-label="Interactive species map">
         <div class="panel-heading coverage-header">
           <div class="coverage-heading">
             <div class="coverage-heading-title"><span class="coverage-kicker">Pathogen coverage</span><div class="coverage-title-row"><h2>Bacterial Pathogens of Humans</h2><button type="button" class="info-button" data-info="coverage" aria-label="Information about bacterial pathogen coverage" aria-haspopup="dialog" aria-expanded="false">i</button></div></div>
-            <div class="coverage-actions"><div class="button-info-group"><button class="button coverage-download" id="downloadPathogensCsv" type="button" aria-label="Download CSV of all pathogens, taxonomy, feature counts, and Pathogenic Interest Index calculations" title="Download all pathogens, their taxonomy, all 73 feature yes counts, and Pathogenic Interest Index calculation inputs as CSV"><i class="bi bi-download" aria-hidden="true"></i><span>Download CSV</span></button><button type="button" class="info-button" data-info="download" aria-label="Information about the CSV download" aria-haspopup="dialog" aria-expanded="false">i</button></div></div>
+            <div class="coverage-actions"><div class="button-info-group"><button class="button coverage-download" id="downloadPathogensCsv" type="button" aria-label="Download CSV of all pathogens, taxonomy, feature counts, and Pathogenic Interest Index calculations" title="Download all pathogens, their taxonomy, all expert-feature yes counts, and Pathogenic Interest Index calculation inputs as CSV"><i class="bi bi-download" aria-hidden="true"></i><span>Download CSV</span></button><button type="button" class="info-button" data-info="download" aria-label="Information about the CSV download" aria-haspopup="dialog" aria-expanded="false">i</button></div></div>
           </div>
           <div class="panel-metrics coverage-summary" aria-label="Dataset summary">
             <div class="metric metric-primary"><strong class="metric-value" id="visibleSpeciesCount">—</strong><span class="metric-label">of <span id="speciesCount">—</span> pathogen profiles</span></div>
@@ -104,10 +104,10 @@
     const formatNumber = (value) => value == null ? '—' : Number(value).toLocaleString();
     const helpContent={
       coverage:{title:'Bacterial pathogen coverage',body:`<p>This Explorer maps bacterial species with evidence assessed for pathogenicity in humans. The release contains one point per species, using its saved 2D feature coordinates.</p><ul><li><strong>Species profiles:</strong> the first number is visible after search and PMID filters; the second is the full dataset.</li><li><strong>Features:</strong> the number of expert-defined characteristics included in each species profile.</li><li><strong>Accepted species–PMID records:</strong> species and PubMed record pairs that passed the human pathogen evidence threshold.</li><li><strong>Estimated pathogen-supporting publications:</strong> estimated from positive sampled records, abstracts fetched, and PubMed records found.</li><li><strong>Counted pathogen-wide records:</strong> the sum of per-species PubMed search results; a PMID returned for multiple species is counted for each search.</li><li><strong>Bacterial species in taxonomy:</strong> the count in the cited LPSN taxonomy snapshot.</li></ul>`},
-      download:{title:'Download the species table',body:`<p>The CSV contains the eligible species rows, taxonomy ranks, Pathogenic Interest Index, evidence and abstract counts, estimated pathogen-supporting publications, and yes counts for the 73 expert features. Values are calculated for the dataset, not just the points currently visible after filtering.</p>`},
+      download:{title:'Download the species table',body:`<p>The CSV contains the eligible species rows, taxonomy ranks, Pathogenic Interest Index, evidence and abstract counts, estimated pathogen-supporting publications, and yes counts for the 71 expert features. Values are calculated for the dataset, not just the points currently visible after filtering.</p>`},
       search:{title:'Search species',body:`<p>Search by a species name, recorded synonym, or taxonomic group. Suggestions can be accepted with Tab; press Enter to search. Selecting a species point opens its profile and evidence.</p>`},
-      colour:{title:'Colour points by feature',body:`<p>Choose one of the expert features, a pathogenicity estimate, or a taxonomy rank. For a feature, color shows the share of scored pathogen-evidence abstracts answered yes for that species. Estimates are shown from 0 to 1; taxonomy selections use categories.</p><p>Zero or unscored feature values appear gray. The selected feature’s definition is shown above the map.</p>`},
-      'colour-settings':{title:'Colour settings',body:`<p>For numeric features and estimates, choose a continuous colormap, reverse its direction, and set point outlines to black or white. These controls are disabled for categorical taxonomy colors.</p>`},
+      colour:{title:'Colour points by feature',body:`<p>Choose one of the expert features or a taxonomy rank. For a feature, color shows the share of scored pathogen-evidence abstracts answered yes for that species. Taxonomy selections use categories.</p><p>Zero or unscored feature values appear gray. The selected feature’s definition is shown above the map.</p>`},
+      'colour-settings':{title:'Colour settings',body:`<p>For numeric features, choose a continuous colormap, reverse its direction, and set point outlines to black or white. These controls are disabled for categorical taxonomy colors.</p>`},
       map:{title:'Species map',body:`<p>Each point is one bacterial species placed at its saved IMSTE 2D coordinates, derived from its expert-feature profile. Point color follows the selected feature, estimate, or taxonomy rank; point size can show the Pathogenic Interest Index.</p><p>Hover for a preview and evidence counts. Select a point to open its species profile and PubMed evidence. The 2D positions support comparison and do not represent geographic locations.</p>`},
       'feature-plots':{title:'Feature plots',body:`<p>Open the lower plot to compare two selected features, pathogenicity estimates, or taxonomy values across species. Its colors follow the main map selection. Gray points can be shown for zero or unscored values.</p>`},
       'reset-view':{title:'Reset map view',body:`<p>Restore the main species map to its initial zoom and pan. This does not change the selected species, filters, or color settings.</p>`},
@@ -422,19 +422,6 @@
     function addColorOptions(data) {
       const select = byId('colorBy');
       select.replaceChildren();
-      const scoreGroup = document.createElement('optgroup');
-      scoreGroup.label = 'Pathogenicity estimates';
-      for (const [key, label] of [
-        ['pathogenicity_fraction', 'Estimated pathogenicity fraction'],
-        ['publication_volume_score', 'Publication volume score · 0–1'],
-        ['pathogenicity_fraction_score', 'Pathogenicity fraction score · 0–1'],
-      ]) {
-        const option = document.createElement('option');
-        option.value = `score:${key}`;
-        option.textContent = label;
-        scoreGroup.append(option);
-      }
-      select.append(scoreGroup);
       const taxonomyGroup = document.createElement('optgroup');
       taxonomyGroup.label = 'Taxonomy';
       for (const rank of data.taxonomy_levels) {
@@ -460,7 +447,7 @@
         }
         select.append(group);
       }
-      select.value = 'score:pathogenicity_fraction';
+      select.value = 'feature:animal_contact';
     }
 
     function addProfileMetrics(records) {

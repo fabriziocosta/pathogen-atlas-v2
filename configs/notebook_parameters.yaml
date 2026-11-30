@@ -35,7 +35,7 @@ phase3_abstract_decisions:
   max_calls: null
   confidence_threshold: 0.75
   expert_question_config_path: configs/domain_expert_questions.yaml
-  expert_run_id: jev-domain-expert-features-v1
+  expert_run_id: jev-domain-expert-features-v2
   expert_max_calls: null
   expert_checkpoint_every: 100
   question_confidence_threshold: 0.75
@@ -62,7 +62,7 @@ phase4_table_creation:
   question_key: human_pathogen_evidence
   question_config_path: configs/llm_questions.yaml
   run_id: jev-human-pathogen-evidence-v1
-  expert_run_id: jev-domain-expert-features-v1
+  expert_run_id: jev-domain-expert-features-v2
   confidence_threshold: 0.75
   question_confidence_threshold: 0.75
   first_window_years: 10

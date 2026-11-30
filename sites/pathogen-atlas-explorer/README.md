@@ -6,9 +6,8 @@ need a Python server or database after publication.
 
 The map has exactly one point per species, using that species’ saved Phase 5
 coordinates, and a domain-expert feature profile. Use
-**Colour points by feature (choose from list)** to select any of the 73 feature prevalences, the estimated
-pathogenicity fraction, either 0–1 pathogenicity score, or taxonomy ranks from
-domain through genus. Open **Color settings** to choose a continuous
+**Colour points by feature (choose from list)** to select any of the 71 expert-feature prevalences or taxonomy ranks from domain
+through genus. Pathogenicity estimates remain available in the secondary feature plots. Open **Color settings** to choose a continuous
 **Feature colormap** for numeric values, reverse it, or switch species-circle
 edges between white and black (black by default). The colormap and reverse
 controls are disabled for categorical taxonomy colors.
@@ -31,7 +30,7 @@ a PMID returned for more than one species is counted in each species search.
 Each supporting PMID includes the Jev confidence (`p_yes`) in its details.
 Confidence is right-aligned beside the PMID, and the list can be sorted by
 newest publication date or highest confidence.
-The species profile also includes all 73 domain-expert features in a compact
+The species profile also includes all 71 domain-expert features in a compact
 three-column layout, grouped into bordered category boxes such as
 transmission and patient. Each bar shows the share of scored abstracts
 answered yes and the scored yes/total count; select a feature to read its
