@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.35] - 2026-11-30
+
+- Reposition Explorer information icons before their labels, merge synonym help into taxonomy, and integrate the CSV and reset-view help icons into their buttons.
+
 ## [2.0.34] - 2026-11-30
 
 - Capitalize the Explorer heading and add “i” popovers explaining its dataset, controls, metrics, map, features, and evidence sections.
