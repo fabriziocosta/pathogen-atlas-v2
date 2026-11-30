@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.36] - 2026-11-30
+
+- Place Feature plots and Custom Questions information icons inside their controls, remove the extra axis, zero-value, size, and PMID-filter icons, and add spacing below search and colour labels.
+
 ## [2.0.35] - 2026-11-30
 
 - Reposition Explorer information icons before their labels, merge synonym help into taxonomy, and integrate the CSV and reset-view help icons into their buttons.
