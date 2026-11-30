@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.41] - 2026-11-30
+
+- Add Pathogenic Interest Index as a selectable map colour alongside Pathogen index (fraction).
+
 ## [2.0.40] - 2026-11-30
 
 - Show the Pathogenic Interest Index first in the green species-profile card, followed by the pathogen index fraction.

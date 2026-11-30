@@ -6,9 +6,10 @@ need a Python server or database after publication.
 
 The map has exactly one point per species, using that species’ saved Phase 5
 coordinates, and a domain-expert feature profile. Use
-**Colour points by feature (choose from list)** to select any of the 71 expert-feature prevalences, the Pathogen Index (fraction),
-or taxonomy ranks from domain through genus. The index is also available in the
-secondary feature plots. Open **Color settings** to choose a continuous
+**Colour points by feature (choose from list)** to select any of the 71
+expert-feature prevalences, the Pathogenic Interest Index, the Pathogen Index
+(fraction), or taxonomy ranks from domain through genus. Both indices are also
+available in the secondary feature plots. Open **Color settings** to choose a continuous
 **Feature colormap** for numeric values, reverse it, or switch species-circle
 edges between white and black (black by default). The colormap and reverse
 controls are disabled for categorical taxonomy colors.
@@ -47,9 +48,9 @@ return to uniform point sizes.
 The map opens with **Escherichia coli** selected and colored by the estimated
 pathogenicity fraction, with reversed Yellow–Green–Blue and Pathogenic Interest
 Index sizing enabled. The feature explanation appears above the map. Expand the
-lower **+** control to compare any two feature, Pathogen Index (fraction), or taxonomy values in a second
-2D plot; its colors follow the main map selection, and zero or unscored values
-can be shown in gray.
+lower **+** control to compare two expert features, indices, or taxonomy values
+in a second 2D plot. Its colors follow the main map selection, and zero or
+unscored values can be shown in gray.
 To open a species profile directly, append `?species=` and the URL-encoded
 species name to the explorer URL, for example `?species=Escherichia%20coli`.
 If a requested name is not in the explorer dataset, the map shows a message
