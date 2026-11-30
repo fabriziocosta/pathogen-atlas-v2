@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.42] - 2026-11-30
+
+- Open the species map colored by Pathogenic Interest Index so it is immediately visible as the first color choice.
+
 ## [2.0.41] - 2026-11-30
 
 - Add Pathogenic Interest Index as a selectable map colour alongside Pathogen index (fraction).

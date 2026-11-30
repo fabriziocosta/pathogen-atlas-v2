@@ -45,9 +45,9 @@ Each selected species profile shows the Pathogenic Interest Index and then the
 pathogen index as a fraction. Enable **Size by Pathogenic
 Interest Index** to scale map point area by the saved V2 index; clear it to
 return to uniform point sizes.
-The map opens with **Escherichia coli** selected and colored by the estimated
-pathogenicity fraction, with reversed Yellow–Green–Blue and Pathogenic Interest
-Index sizing enabled. The feature explanation appears above the map. Expand the
+The map opens with **Escherichia coli** selected and colored by the Pathogenic
+Interest Index, with reversed Yellow–Green–Blue and Pathogenic Interest Index
+sizing enabled. The selected measure’s explanation appears above the map. Expand the
 lower **+** control to compare two expert features, indices, or taxonomy values
 in a second 2D plot. Its colors follow the main map selection, and zero or
 unscored values can be shown in gray.
