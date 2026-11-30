@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.39] - 2026-11-30
+
+- Add Pathogen index (fraction) as a selectable map colour while keeping the other two score options hidden.
+
 ## [2.0.38] - 2026-11-30
 
 - Match Explorer search terms as whole words across species names, synonyms, and taxonomy while keeping inline autocomplete.
