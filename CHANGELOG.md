@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.0.34] - 2026-11-30
+
+- Capitalize the Explorer heading and add “i” popovers explaining its dataset, controls, metrics, map, features, and evidence sections.
+
 ## [2.0.33] - 2026-11-30
 
 - Simplify the Explorer profile metrics to species publication count and pathogen index fraction, show the data generation date, and clarify the human bacterial pathogen scope and evidence labels.
